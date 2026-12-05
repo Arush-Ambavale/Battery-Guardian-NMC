@@ -1,0 +1,25 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large regenerable 10 Hz intermediate CSVs
+results/soc/dataset4_segmentB_preprocessed_10Hz.csv
+results/soc/dataset4_segmentB_soc_predictions_10Hz.csv
+
+# Raw extracted KIT archives (regenerable via src/soh_rul/extract_kit.ps1)
+data/kit_raw_zips/
+data/kit_extracted_eoc/
+data/kit_extracted_pls/
+data/cleanedFinal4/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.asv
+*.tmp
+.vscode/
+.idea/
